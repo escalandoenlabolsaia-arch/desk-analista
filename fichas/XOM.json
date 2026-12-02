@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "ticker": "XOM",
+  "sector": "Energy",
+  "fecha_ficha": "2026-12-02",
+  "fundamentos": {
+    "pe": 16.71,
+    "pb": 2.5,
+    "roe": 15.53,
+    "deuda_ebitda": 0.44,
+    "margen_op": 12.88,
+    "margen_neto": null,
+    "fcf_usd": 28318750720
+  },
+  "proximo_earnings": "2026-10-30",
+  "veredicto": "solido",
+  "debiles": [],
+  "metricas_sin_datos": [],
+  "tesis_1_linea": "XOM vale por su flujo de caja libre robusto y alta rentabilidad operativa respaldada por una posición dominante en upstream y una transición gradual a energía renovable; riesgo principal: la aceleración de la descarbonización y regulaciones climáticas que podrían erosionar la demanda de hidrocarburos."
+}
