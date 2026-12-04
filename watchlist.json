@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "empresas": {
     "UNH": {
       "desde": "2026-09-10",
@@ -53,7 +53,7 @@
     },
     "XOM": {
       "desde": "2026-12-02",
-      "ultima_senal": "2026-12-02",
+      "ultima_senal": "2026-12-03",
       "origen": [
         "setup"
       ]
