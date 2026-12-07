@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "fecha": "2026-12-05",
-  "madre_fecha": "2026-12-05",
+  "fecha": "2026-12-07",
+  "madre_fecha": "2026-12-07",
   "corrida_ok": true,
   "resumen": {
     "empresas": 8
@@ -11,7 +11,7 @@
       "ticker": "ABT",
       "sector": "Healthcare",
       "desde": "2026-10-10",
-      "dias_seguimiento": 56,
+      "dias_seguimiento": 58,
       "ultima_senal": "2026-10-23",
       "origen": [
         "setup"
@@ -27,7 +27,7 @@
       "ticker": "AMZN",
       "sector": "Consumer Cyclical",
       "desde": "2026-09-10",
-      "dias_seguimiento": 86,
+      "dias_seguimiento": 88,
       "ultima_senal": "2026-09-10",
       "origen": [
         "seed"
@@ -43,7 +43,7 @@
       "ticker": "DE",
       "sector": "Industrials",
       "desde": "2026-11-06",
-      "dias_seguimiento": 29,
+      "dias_seguimiento": 31,
       "ultima_senal": "2026-11-06",
       "origen": [
         "setup"
@@ -59,7 +59,7 @@
       "ticker": "PLTR",
       "sector": "Technology",
       "desde": "2026-11-26",
-      "dias_seguimiento": 9,
+      "dias_seguimiento": 11,
       "ultima_senal": "2026-11-30",
       "origen": [
         "setup"
@@ -75,7 +75,7 @@
       "ticker": "SCHW",
       "sector": "Financial Services",
       "desde": "2026-10-15",
-      "dias_seguimiento": 51,
+      "dias_seguimiento": 53,
       "ultima_senal": "2026-10-15",
       "origen": [
         "setup"
@@ -91,7 +91,7 @@
       "ticker": "UNH",
       "sector": "Healthcare",
       "desde": "2026-09-10",
-      "dias_seguimiento": 86,
+      "dias_seguimiento": 88,
       "ultima_senal": "2026-09-10",
       "origen": [
         "seed"
@@ -107,7 +107,7 @@
       "ticker": "VZ",
       "sector": "Communication Services",
       "desde": "2026-10-30",
-      "dias_seguimiento": 36,
+      "dias_seguimiento": 38,
       "ultima_senal": "2026-10-30",
       "origen": [
         "setup"
@@ -123,8 +123,8 @@
       "ticker": "XOM",
       "sector": "Energy",
       "desde": "2026-12-02",
-      "dias_seguimiento": 3,
-      "ultima_senal": "2026-12-05",
+      "dias_seguimiento": 5,
+      "ultima_senal": "2026-12-07",
       "origen": [
         "setup"
       ],
