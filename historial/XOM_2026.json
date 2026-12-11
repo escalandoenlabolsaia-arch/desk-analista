@@ -163,6 +163,28 @@
       "proximo_earnings": "2026-10-30",
       "nuevos_filings": [],
       "tesis_1_linea": "XOM vale por su flujo de caja libre robusto y alta rentabilidad operativa respaldada por una posición dominante en upstream y una transición gradual a energía renovable; riesgo principal: la aceleración de la descarbonización y regulaciones climáticas que podrían erosionar la demanda de hidrocarburos."
+    },
+    {
+      "fecha": "2026-12-11",
+      "precio": 152.44,
+      "dist_ema200": -0.0098,
+      "dist_ema50": -0.0719,
+      "rsi": 30.698,
+      "vol_ratio": 0.254,
+      "senales": [],
+      "n_fondos": 0,
+      "insiders_neto_usd": null,
+      "fundamentos": {
+        "pe": 16.71,
+        "pb": 2.5,
+        "roe": 15.53,
+        "deuda_ebitda": 0.44,
+        "margen_op": 12.88,
+        "score": "solido"
+      },
+      "proximo_earnings": "2026-10-30",
+      "nuevos_filings": [],
+      "tesis_1_linea": "XOM vale por su flujo de caja libre robusto y alta rentabilidad operativa respaldada por una posición dominante en upstream y una transición gradual a energía renovable; riesgo principal: la aceleración de la descarbonización y regulaciones climáticas que podrían erosionar la demanda de hidrocarburos."
     }
   ]
 }
