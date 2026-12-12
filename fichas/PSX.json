@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "ticker": "PSX",
+  "sector": "Energy",
+  "fecha_ficha": "2026-12-12",
+  "fundamentos": {
+    "pe": 7.58,
+    "pb": 2.69,
+    "roe": 39.84,
+    "deuda_ebitda": 1.2,
+    "margen_op": 8.2,
+    "margen_neto": null,
+    "fcf_usd": 9516749824
+  },
+  "proximo_earnings": "2026-10-28",
+  "veredicto": "solido",
+  "debiles": [],
+  "metricas_sin_datos": [],
+  "tesis_1_linea": "Alta generación de flujo de caja libre y ROE excepcionalmente alto respaldan una valoración atractiva, pero la dependencia de precios volátiles del petróleo y riesgos regulatorios representan el principal riesgo."
+}

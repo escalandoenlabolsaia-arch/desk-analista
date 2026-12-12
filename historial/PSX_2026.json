@@ -1,0 +1,30 @@
+{
+  "ticker": "PSX",
+  "anio": 2026,
+  "dias": [
+    {
+      "fecha": "2026-12-12",
+      "precio": 236.42,
+      "dist_ema200": 0.0824,
+      "dist_ema50": -0.0657,
+      "rsi": 36.1476,
+      "vol_ratio": 2.8406,
+      "senales": [
+        "setup"
+      ],
+      "n_fondos": 1,
+      "insiders_neto_usd": 0.0,
+      "fundamentos": {
+        "pe": 7.58,
+        "pb": 2.69,
+        "roe": 39.84,
+        "deuda_ebitda": 1.2,
+        "margen_op": 8.2,
+        "score": "solido"
+      },
+      "proximo_earnings": "2026-10-28",
+      "nuevos_filings": [],
+      "tesis_1_linea": "Alta generación de flujo de caja libre y ROE excepcionalmente alto respaldan una valoración atractiva, pero la dependencia de precios volátiles del petróleo y riesgos regulatorios representan el principal riesgo."
+    }
+  ]
+}
