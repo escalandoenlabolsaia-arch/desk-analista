@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "fecha": "2026-12-14",
-  "madre_fecha": "2026-12-14",
+  "fecha": "2026-12-15",
+  "madre_fecha": "2026-12-15",
   "corrida_ok": true,
   "resumen": {
     "empresas": 9
@@ -11,13 +11,13 @@
       "ticker": "ABT",
       "sector": "Healthcare",
       "desde": "2026-10-10",
-      "dias_seguimiento": 65,
+      "dias_seguimiento": 66,
       "ultima_senal": "2026-10-23",
       "origen": [
         "setup"
       ],
-      "precio": 104.41,
-      "rsi": 47.6104,
+      "precio": 103.585,
+      "rsi": 45.7703,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "solido",
@@ -27,13 +27,13 @@
       "ticker": "AMZN",
       "sector": "Consumer Cyclical",
       "desde": "2026-09-10",
-      "dias_seguimiento": 95,
+      "dias_seguimiento": 96,
       "ultima_senal": "2026-09-10",
       "origen": [
         "seed"
       ],
-      "precio": 253.02,
-      "rsi": 47.2335,
+      "precio": 254.275,
+      "rsi": 48.3611,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "solido",
@@ -43,13 +43,13 @@
       "ticker": "DE",
       "sector": "Industrials",
       "desde": "2026-11-06",
-      "dias_seguimiento": 38,
+      "dias_seguimiento": 39,
       "ultima_senal": "2026-11-06",
       "origen": [
         "setup"
       ],
-      "precio": 626.25,
-      "rsi": 41.9697,
+      "precio": 612.01,
+      "rsi": 38.2635,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "mixto",
@@ -59,13 +59,13 @@
       "ticker": "PLTR",
       "sector": "Technology",
       "desde": "2026-11-26",
-      "dias_seguimiento": 18,
+      "dias_seguimiento": 19,
       "ultima_senal": "2026-11-30",
       "origen": [
         "setup"
       ],
-      "precio": 181.72,
-      "rsi": 54.7149,
+      "precio": 179.5729,
+      "rsi": 52.9776,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "mixto",
@@ -75,17 +75,15 @@
       "ticker": "PSX",
       "sector": "Energy",
       "desde": "2026-12-12",
-      "dias_seguimiento": 2,
+      "dias_seguimiento": 3,
       "ultima_senal": "2026-12-14",
       "origen": [
         "setup"
       ],
-      "precio": 239.35,
-      "rsi": 39.5491,
-      "n_fondos": 1,
-      "senales_hoy": [
-        "setup"
-      ],
+      "precio": 231.335,
+      "rsi": 32.7995,
+      "n_fondos": 0,
+      "senales_hoy": [],
       "veredicto": "solido",
       "proximo_earnings": "2026-10-28"
     },
@@ -93,13 +91,13 @@
       "ticker": "SCHW",
       "sector": "Financial Services",
       "desde": "2026-10-15",
-      "dias_seguimiento": 60,
+      "dias_seguimiento": 61,
       "ultima_senal": "2026-10-15",
       "origen": [
         "setup"
       ],
-      "precio": 91.01,
-      "rsi": 45.657,
+      "precio": 89.15,
+      "rsi": 40.6471,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "solido",
@@ -109,13 +107,13 @@
       "ticker": "UNH",
       "sector": "Healthcare",
       "desde": "2026-09-10",
-      "dias_seguimiento": 95,
+      "dias_seguimiento": 96,
       "ultima_senal": "2026-09-10",
       "origen": [
         "seed"
       ],
-      "precio": 341.72,
-      "rsi": 36.392,
+      "precio": 338.6199,
+      "rsi": 35.015,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "solido",
@@ -125,13 +123,13 @@
       "ticker": "VZ",
       "sector": "Communication Services",
       "desde": "2026-10-30",
-      "dias_seguimiento": 45,
+      "dias_seguimiento": 46,
       "ultima_senal": "2026-10-30",
       "origen": [
         "setup"
       ],
-      "precio": 48.29,
-      "rsi": 59.6839,
+      "precio": 47.8451,
+      "rsi": 54.8403,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "mixto",
@@ -141,13 +139,13 @@
       "ticker": "XOM",
       "sector": "Energy",
       "desde": "2026-12-02",
-      "dias_seguimiento": 12,
+      "dias_seguimiento": 13,
       "ultima_senal": "2026-12-07",
       "origen": [
         "setup"
       ],
-      "precio": 153.455,
-      "rsi": 33.0256,
+      "precio": 147.87,
+      "rsi": 26.128,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "solido",
