@@ -93,6 +93,28 @@
       "proximo_earnings": "2026-10-28",
       "nuevos_filings": [],
       "tesis_1_linea": "Alta generación de flujo de caja libre y ROE excepcionalmente alto respaldan una valoración atractiva, pero la dependencia de precios volátiles del petróleo y riesgos regulatorios representan el principal riesgo."
+    },
+    {
+      "fecha": "2026-12-17",
+      "precio": 234.98,
+      "dist_ema200": 0.0739,
+      "dist_ema50": -0.063,
+      "rsi": 38.1014,
+      "vol_ratio": 1.2032,
+      "senales": [],
+      "n_fondos": 0,
+      "insiders_neto_usd": null,
+      "fundamentos": {
+        "pe": 7.58,
+        "pb": 2.69,
+        "roe": 39.84,
+        "deuda_ebitda": 1.2,
+        "margen_op": 8.2,
+        "score": "solido"
+      },
+      "proximo_earnings": "2026-10-28",
+      "nuevos_filings": [],
+      "tesis_1_linea": "Alta generación de flujo de caja libre y ROE excepcionalmente alto respaldan una valoración atractiva, pero la dependencia de precios volátiles del petróleo y riesgos regulatorios representan el principal riesgo."
     }
   ]
 }

@@ -1695,6 +1695,28 @@
       "proximo_earnings": "2026-07-30",
       "nuevos_filings": [],
       "tesis_1_linea": "Amazon sigue dominando la logística y la nube con crecimiento de ingresos recurrentes y alto ROE, pero su valoración alta y dependencia de márgenes de consumo cíclico frente a la inflación representan el principal riesgo."
+    },
+    {
+      "fecha": "2026-12-17",
+      "precio": 250.29,
+      "dist_ema200": 0.0046,
+      "dist_ema50": -0.021,
+      "rsi": 45.0531,
+      "vol_ratio": 1.1464,
+      "senales": [],
+      "n_fondos": 0,
+      "insiders_neto_usd": null,
+      "fundamentos": {
+        "pe": 20.23,
+        "pb": 4.41,
+        "roe": 27.42,
+        "deuda_ebitda": 1.66,
+        "margen_op": 13.09,
+        "score": "solido"
+      },
+      "proximo_earnings": "2026-10-29",
+      "nuevos_filings": [],
+      "tesis_1_linea": "Amazon sigue generando crecimiento de ingresos y alta rentabilidad operativa impulsada por su ecosistema de comercio, cloud y logística, pero su valoración depende críticamente de la capacidad de revertir el flujo de caja libre negativo y sostener márgenes frente a crecientes costos y competencia."
     }
   ]
 }

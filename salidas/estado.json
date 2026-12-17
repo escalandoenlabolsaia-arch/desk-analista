@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "fecha": "2026-12-16",
-  "madre_fecha": "2026-12-16",
+  "fecha": "2026-12-17",
+  "madre_fecha": "2026-12-17",
   "corrida_ok": true,
   "resumen": {
     "empresas": 9
@@ -11,13 +11,13 @@
       "ticker": "ABT",
       "sector": "Healthcare",
       "desde": "2026-10-10",
-      "dias_seguimiento": 67,
+      "dias_seguimiento": 68,
       "ultima_senal": "2026-10-23",
       "origen": [
         "setup"
       ],
-      "precio": 103.67,
-      "rsi": 45.9588,
+      "precio": 104.79,
+      "rsi": 49.002,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "solido",
@@ -27,29 +27,29 @@
       "ticker": "AMZN",
       "sector": "Consumer Cyclical",
       "desde": "2026-09-10",
-      "dias_seguimiento": 97,
+      "dias_seguimiento": 98,
       "ultima_senal": "2026-09-10",
       "origen": [
         "seed"
       ],
-      "precio": 253.28,
-      "rsi": 47.4575,
+      "precio": 250.29,
+      "rsi": 45.0531,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "solido",
-      "proximo_earnings": "2026-07-30"
+      "proximo_earnings": "2026-10-29"
     },
     {
       "ticker": "DE",
       "sector": "Industrials",
       "desde": "2026-11-06",
-      "dias_seguimiento": 40,
+      "dias_seguimiento": 41,
       "ultima_senal": "2026-11-06",
       "origen": [
         "setup"
       ],
-      "precio": 626.12,
-      "rsi": 41.9352,
+      "precio": 604.01,
+      "rsi": 36.3201,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "mixto",
@@ -59,13 +59,13 @@
       "ticker": "PLTR",
       "sector": "Technology",
       "desde": "2026-11-26",
-      "dias_seguimiento": 20,
+      "dias_seguimiento": 21,
       "ultima_senal": "2026-11-30",
       "origen": [
         "setup"
       ],
-      "precio": 175.89,
-      "rsi": 50.152,
+      "precio": 182.96,
+      "rsi": 55.5576,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "mixto",
@@ -75,13 +75,13 @@
       "ticker": "PSX",
       "sector": "Energy",
       "desde": "2026-12-12",
-      "dias_seguimiento": 4,
+      "dias_seguimiento": 5,
       "ultima_senal": "2026-12-14",
       "origen": [
         "setup"
       ],
-      "precio": 234.33,
-      "rsi": 34.7527,
+      "precio": 234.98,
+      "rsi": 38.1014,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "solido",
@@ -91,13 +91,13 @@
       "ticker": "SCHW",
       "sector": "Financial Services",
       "desde": "2026-10-15",
-      "dias_seguimiento": 62,
+      "dias_seguimiento": 63,
       "ultima_senal": "2026-10-15",
       "origen": [
         "setup"
       ],
-      "precio": 91.04,
-      "rsi": 45.7577,
+      "precio": 89.52,
+      "rsi": 42.0478,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "solido",
@@ -107,13 +107,13 @@
       "ticker": "UNH",
       "sector": "Healthcare",
       "desde": "2026-09-10",
-      "dias_seguimiento": 97,
+      "dias_seguimiento": 98,
       "ultima_senal": "2026-09-10",
       "origen": [
         "seed"
       ],
-      "precio": 339.82,
-      "rsi": 35.5558,
+      "precio": 338.88,
+      "rsi": 35.6112,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "solido",
@@ -123,13 +123,13 @@
       "ticker": "VZ",
       "sector": "Communication Services",
       "desde": "2026-10-30",
-      "dias_seguimiento": 47,
+      "dias_seguimiento": 48,
       "ultima_senal": "2026-10-30",
       "origen": [
         "setup"
       ],
-      "precio": 48.54,
-      "rsi": 61.2607,
+      "precio": 47.83,
+      "rsi": 54.6891,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "mixto",
@@ -139,13 +139,13 @@
       "ticker": "XOM",
       "sector": "Energy",
       "desde": "2026-12-02",
-      "dias_seguimiento": 14,
+      "dias_seguimiento": 15,
       "ultima_senal": "2026-12-07",
       "origen": [
         "setup"
       ],
-      "precio": 151.23,
-      "rsi": 29.4035,
+      "precio": 146.9,
+      "rsi": 25.7834,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "solido",
