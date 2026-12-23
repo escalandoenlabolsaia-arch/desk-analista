@@ -1805,6 +1805,28 @@
       "proximo_earnings": "2026-10-13",
       "nuevos_filings": [],
       "tesis_1_linea": "UNH vale por su liderazgo en seguros de salud con flujos de caja libres masivos y alta rentabilidad sostenida, pero su principal riesgo es la exposición regulatoria y de precios que puede erosionar márgenes y limitar el crecimiento de primas."
+    },
+    {
+      "fecha": "2026-12-23",
+      "precio": 348.73,
+      "dist_ema200": -0.0572,
+      "dist_ema50": -0.0487,
+      "rsi": 43.9424,
+      "vol_ratio": 0.8574,
+      "senales": [],
+      "n_fondos": 0,
+      "insiders_neto_usd": null,
+      "fundamentos": {
+        "pe": 19.34,
+        "pb": 3.1,
+        "roe": 15.77,
+        "deuda_ebitda": 2.57,
+        "margen_op": 5.85,
+        "score": "solido"
+      },
+      "proximo_earnings": "2026-10-13",
+      "nuevos_filings": [],
+      "tesis_1_linea": "UNH vale por su liderazgo en seguros de salud con flujos de caja libres masivos y alta rentabilidad sostenida, pero su principal riesgo es la exposición regulatoria y de precios que puede erosionar márgenes y limitar el crecimiento de primas."
     }
   ]
 }
