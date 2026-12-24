@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "ticker": "MDT",
+  "sector": "Healthcare",
+  "fecha_ficha": "2026-12-24",
+  "fundamentos": {
+    "pe": 18.09,
+    "pb": 2.42,
+    "roe": 13.91,
+    "deuda_ebitda": 2.66,
+    "margen_op": 19.42,
+    "margen_neto": null,
+    "fcf_usd": 6567875072
+  },
+  "proximo_earnings": "2026-11-24",
+  "veredicto": "solido",
+  "debiles": [],
+  "metricas_sin_datos": [],
+  "tesis_1_linea": "MDT vale por su liderazgo global en dispositivos médicos y robusto flujo de caja libre que sustenta dividendos crecientes, pero su principal riesgo es la exposición a regulaciones y litigios que pueden erosionar márgenes y limitar la innovación."
+}

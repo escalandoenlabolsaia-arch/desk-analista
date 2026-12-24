@@ -1,23 +1,23 @@
 {
   "version": 1,
-  "fecha": "2026-12-23",
-  "madre_fecha": "2026-12-23",
+  "fecha": "2026-12-24",
+  "madre_fecha": "2026-12-24",
   "corrida_ok": true,
   "resumen": {
-    "empresas": 9
+    "empresas": 10
   },
   "watchlist": [
     {
       "ticker": "ABT",
       "sector": "Healthcare",
       "desde": "2026-10-10",
-      "dias_seguimiento": 74,
+      "dias_seguimiento": 75,
       "ultima_senal": "2026-10-23",
       "origen": [
         "setup"
       ],
-      "precio": 105.55,
-      "rsi": 51.2744,
+      "precio": 106.77,
+      "rsi": 54.524,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "solido",
@@ -27,13 +27,13 @@
       "ticker": "AMZN",
       "sector": "Consumer Cyclical",
       "desde": "2026-09-10",
-      "dias_seguimiento": 104,
+      "dias_seguimiento": 105,
       "ultima_senal": "2026-09-10",
       "origen": [
         "seed"
       ],
-      "precio": 269.62,
-      "rsi": 60.6924,
+      "precio": 273.24,
+      "rsi": 63.0281,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "solido",
@@ -43,29 +43,47 @@
       "ticker": "DE",
       "sector": "Industrials",
       "desde": "2026-11-06",
-      "dias_seguimiento": 47,
+      "dias_seguimiento": 48,
       "ultima_senal": "2026-11-06",
       "origen": [
         "setup"
       ],
-      "precio": 627.04,
-      "rsi": 45.4264,
+      "precio": 638.08,
+      "rsi": 49.6941,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "mixto",
       "proximo_earnings": "2026-11-25"
     },
     {
+      "ticker": "MDT",
+      "sector": "Healthcare",
+      "desde": "2026-12-24",
+      "dias_seguimiento": 0,
+      "ultima_senal": "2026-12-24",
+      "origen": [
+        "setup"
+      ],
+      "precio": 93.34,
+      "rsi": 47.9828,
+      "n_fondos": 0,
+      "senales_hoy": [
+        "setup"
+      ],
+      "veredicto": "solido",
+      "proximo_earnings": "2026-11-24"
+    },
+    {
       "ticker": "PLTR",
       "sector": "Technology",
       "desde": "2026-11-26",
-      "dias_seguimiento": 27,
+      "dias_seguimiento": 28,
       "ultima_senal": "2026-11-30",
       "origen": [
         "setup"
       ],
-      "precio": 207.04,
-      "rsi": 68.8348,
+      "precio": 205.75,
+      "rsi": 67.5473,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "mixto",
@@ -75,13 +93,13 @@
       "ticker": "PSX",
       "sector": "Energy",
       "desde": "2026-12-12",
-      "dias_seguimiento": 11,
+      "dias_seguimiento": 12,
       "ultima_senal": "2026-12-14",
       "origen": [
         "setup"
       ],
-      "precio": 248.6,
-      "rsi": 51.5247,
+      "precio": 251.31,
+      "rsi": 53.884,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "solido",
@@ -91,13 +109,13 @@
       "ticker": "SCHW",
       "sector": "Financial Services",
       "desde": "2026-10-15",
-      "dias_seguimiento": 69,
+      "dias_seguimiento": 70,
       "ultima_senal": "2026-10-15",
       "origen": [
         "setup"
       ],
-      "precio": 94.04,
-      "rsi": 56.0704,
+      "precio": 95.33,
+      "rsi": 59.4859,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "solido",
@@ -107,13 +125,13 @@
       "ticker": "UNH",
       "sector": "Healthcare",
       "desde": "2026-09-10",
-      "dias_seguimiento": 104,
+      "dias_seguimiento": 105,
       "ultima_senal": "2026-09-10",
       "origen": [
         "seed"
       ],
-      "precio": 348.73,
-      "rsi": 43.9424,
+      "precio": 346.31,
+      "rsi": 42.9948,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "solido",
@@ -123,13 +141,13 @@
       "ticker": "VZ",
       "sector": "Communication Services",
       "desde": "2026-10-30",
-      "dias_seguimiento": 54,
+      "dias_seguimiento": 55,
       "ultima_senal": "2026-10-30",
       "origen": [
         "setup"
       ],
-      "precio": 50.18,
-      "rsi": 68.3152,
+      "precio": 50.86,
+      "rsi": 71.4013,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "mixto",
@@ -139,13 +157,13 @@
       "ticker": "XOM",
       "sector": "Energy",
       "desde": "2026-12-02",
-      "dias_seguimiento": 21,
+      "dias_seguimiento": 22,
       "ultima_senal": "2026-12-07",
       "origen": [
         "setup"
       ],
-      "precio": 155.9,
-      "rsi": 45.0415,
+      "precio": 159.18,
+      "rsi": 50.592,
       "n_fondos": 0,
       "senales_hoy": [],
       "veredicto": "solido",
