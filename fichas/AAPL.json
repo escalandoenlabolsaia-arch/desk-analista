@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "ticker": "AAPL",
+  "sector": "Technology",
+  "fecha_ficha": "2026-12-25",
+  "fundamentos": {
+    "pe": 38.49,
+    "pb": 44.82,
+    "roe": 142.26,
+    "deuda_ebitda": 0.55,
+    "margen_op": 33.01,
+    "margen_neto": null,
+    "fcf_usd": 105658376192
+  },
+  "proximo_earnings": "2026-11-02",
+  "veredicto": "mixto",
+  "debiles": [
+    "PB 44.8 (max 10)"
+  ],
+  "metricas_sin_datos": [],
+  "tesis_1_linea": "Apple justifica su valoración por su ecosistema de hardware‑software que genera flujos de caja libres masivos y márgenes operativos superiores al 30 %; riesgo principal: dependencia de la innovación de iPhone y vulnerabilidad a ciclos de demanda y regulaciones antitrust."
+}
