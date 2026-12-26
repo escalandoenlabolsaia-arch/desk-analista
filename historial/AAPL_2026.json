@@ -25,6 +25,30 @@
       "proximo_earnings": "2026-11-02",
       "nuevos_filings": [],
       "tesis_1_linea": "Apple justifica su valoración por su ecosistema de hardware‑software que genera flujos de caja libres masivos y márgenes operativos superiores al 30 %; riesgo principal: dependencia de la innovación de iPhone y vulnerabilidad a ciclos de demanda y regulaciones antitrust."
+    },
+    {
+      "fecha": "2026-12-26",
+      "precio": 345.67,
+      "dist_ema200": 0.0921,
+      "dist_ema50": 0.0105,
+      "rsi": 53.0823,
+      "vol_ratio": 0.2995,
+      "senales": [
+        "setup"
+      ],
+      "n_fondos": 1,
+      "insiders_neto_usd": 0.0,
+      "fundamentos": {
+        "pe": 38.49,
+        "pb": 44.82,
+        "roe": 142.26,
+        "deuda_ebitda": 0.55,
+        "margen_op": 33.01,
+        "score": "mixto"
+      },
+      "proximo_earnings": "2026-11-02",
+      "nuevos_filings": [],
+      "tesis_1_linea": "Apple justifica su valoración por su ecosistema de hardware‑software que genera flujos de caja libres masivos y márgenes operativos superiores al 30 %; riesgo principal: dependencia de la innovación de iPhone y vulnerabilidad a ciclos de demanda y regulaciones antitrust."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "fecha": "2026-12-25",
-  "madre_fecha": "2026-12-25",
+  "fecha": "2026-12-26",
+  "madre_fecha": "2026-12-26",
   "corrida_ok": true,
   "resumen": {
     "empresas": 11
@@ -11,8 +11,8 @@
       "ticker": "AAPL",
       "sector": "Technology",
       "desde": "2026-12-25",
-      "dias_seguimiento": 0,
-      "ultima_senal": "2026-12-25",
+      "dias_seguimiento": 1,
+      "ultima_senal": "2026-12-26",
       "origen": [
         "setup"
       ],
@@ -29,7 +29,7 @@
       "ticker": "ABT",
       "sector": "Healthcare",
       "desde": "2026-10-10",
-      "dias_seguimiento": 76,
+      "dias_seguimiento": 77,
       "ultima_senal": "2026-10-23",
       "origen": [
         "setup"
@@ -45,7 +45,7 @@
       "ticker": "AMZN",
       "sector": "Consumer Cyclical",
       "desde": "2026-09-10",
-      "dias_seguimiento": 106,
+      "dias_seguimiento": 107,
       "ultima_senal": "2026-09-10",
       "origen": [
         "seed"
@@ -61,7 +61,7 @@
       "ticker": "DE",
       "sector": "Industrials",
       "desde": "2026-11-06",
-      "dias_seguimiento": 49,
+      "dias_seguimiento": 50,
       "ultima_senal": "2026-11-06",
       "origen": [
         "setup"
@@ -77,8 +77,8 @@
       "ticker": "MDT",
       "sector": "Healthcare",
       "desde": "2026-12-24",
-      "dias_seguimiento": 1,
-      "ultima_senal": "2026-12-25",
+      "dias_seguimiento": 2,
+      "ultima_senal": "2026-12-26",
       "origen": [
         "setup"
       ],
@@ -95,7 +95,7 @@
       "ticker": "PLTR",
       "sector": "Technology",
       "desde": "2026-11-26",
-      "dias_seguimiento": 29,
+      "dias_seguimiento": 30,
       "ultima_senal": "2026-11-30",
       "origen": [
         "setup"
@@ -111,7 +111,7 @@
       "ticker": "PSX",
       "sector": "Energy",
       "desde": "2026-12-12",
-      "dias_seguimiento": 13,
+      "dias_seguimiento": 14,
       "ultima_senal": "2026-12-14",
       "origen": [
         "setup"
@@ -127,7 +127,7 @@
       "ticker": "SCHW",
       "sector": "Financial Services",
       "desde": "2026-10-15",
-      "dias_seguimiento": 71,
+      "dias_seguimiento": 72,
       "ultima_senal": "2026-10-15",
       "origen": [
         "setup"
@@ -143,7 +143,7 @@
       "ticker": "UNH",
       "sector": "Healthcare",
       "desde": "2026-09-10",
-      "dias_seguimiento": 106,
+      "dias_seguimiento": 107,
       "ultima_senal": "2026-09-10",
       "origen": [
         "seed"
@@ -159,7 +159,7 @@
       "ticker": "VZ",
       "sector": "Communication Services",
       "desde": "2026-10-30",
-      "dias_seguimiento": 56,
+      "dias_seguimiento": 57,
       "ultima_senal": "2026-10-30",
       "origen": [
         "setup"
@@ -175,7 +175,7 @@
       "ticker": "XOM",
       "sector": "Energy",
       "desde": "2026-12-02",
-      "dias_seguimiento": 23,
+      "dias_seguimiento": 24,
       "ultima_senal": "2026-12-07",
       "origen": [
         "setup"
